@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+*.db
+venv/
+.venv/
+build/
+.dart_tool/
+.idea/
+.vscode/
+local.properties
